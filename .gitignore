@@ -192,3 +192,7 @@ blog/
 /cmd/ws/ws
 /playground
 /CONTEXT.md
+
+# Local-only AI assistant rules and memory bank (never commit)
+.clinerules/
+memory-bank/
